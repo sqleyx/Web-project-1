@@ -83,3 +83,5 @@ weather-site/
 ## Лицензия и источник данных
 
 Данные о погоде: [Open-Meteo.com](https://open-meteo.com/), лицензия CC BY 4.0. Бесплатный API предназначен для некоммерческого использования, до 10 000 запросов в день. Не убирайте ссылку на источник со страницы.
+
+https://www.figma.com/design/uRRmTMrYhFX8Brlb1Kpc0l/Untitled?node-id=0-1&t=aMynHAJZXNrCxbam-1
